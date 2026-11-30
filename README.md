@@ -3,7 +3,7 @@
 A 60-second arcade target shooter built for the **Cloud9 × JetBrains "Sky's The Limit" Hackathon 2026** — Category 3: Event Mini Game.
 
 **Play it:** open [`index.html`](index.html) in any browser, or play the live demo at
-`https://sandi215.github.io/booth-blaster/` *(link goes live once the repo is published to GitHub Pages)*.
+`https://sandi215.github.io/booth-blaster/` — live on GitHub Pages.
 
 ![Menu](docs/screenshot-menu.png)
 ![Gameplay](docs/screenshot-gameplay.png)
