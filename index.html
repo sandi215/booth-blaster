@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Sky's the Limit: Booth Blaster — Cloud9 x JetBrains</title>
+<style>
+  :root {
+    --sky-deep: #0b1e3a;
+    --sky-mid: #123a6b;
+    --sky-blue: #1e90ff;
+    --cloud9: #4fc3f7;
+    --gold: #ffd54f;
+    --danger: #ff5252;
+    --ink: #eaf6ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: linear-gradient(180deg, #050d1d 0%, #0b1e3a 55%, #123a6b 100%);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 100vh; padding: 12px; overflow: hidden;
+    -webkit-user-select: none; user-select: none;
+  }
+  #wrap {
+    position: relative; width: min(960px, 100%); aspect-ratio: 960 / 600;
+    border-radius: 16px; overflow: hidden;
+    box-shadow: 0 0 0 2px rgba(79,195,247,.35), 0 24px 60px rgba(0,0,0,.55);
+    background: var(--sky-deep);
+    touch-action: none;
+  }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  .overlay {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    background: rgba(5, 13, 29, .72); backdrop-filter: blur(3px);
+    padding: 20px; gap: 10px; z-index: 5;
+  }
+  .hidden { display: none !important; }
+  h1 {
+    font-size: clamp(28px, 5vw, 52px); font-weight: 900; letter-spacing: 1px;
+    line-height: 1.05; text-transform: uppercase;
+    background: linear-gradient(90deg, #4fc3f7, #e1f5fe 45%, #ffd54f);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    text-shadow: 0 0 34px rgba(79,195,247,.25);
+  }
+  h1 .small { display: block; font-size: clamp(13px, 2vw, 19px); letter-spacing: 6px; color: #9fd8f5; -webkit-text-fill-color: #9fd8f5; }
+  h2 { font-size: clamp(22px, 3.4vw, 34px); font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+  .tag { font-size: clamp(12px, 1.6vw, 15px); color: #bfe6ff; opacity: .9; max-width: 560px; line-height: 1.5; }
+  .rules { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin: 4px 0; }
+  .chip {
+    background: rgba(30,144,255,.16); border: 1px solid rgba(79,195,247,.45);
+    border-radius: 999px; padding: 6px 12px; font-size: clamp(11px, 1.5vw, 14px); font-weight: 600;
+  }
+  .chip.gold { border-color: rgba(255,213,79,.6); color: #ffe082; background: rgba(255,213,79,.10); }
+  .chip.bad { border-color: rgba(255,82,82,.6); color: #ff8a80; background: rgba(255,82,82,.10); }
+  .chip.cyan { border-color: rgba(0,229,255,.6); color: #84ffff; background: rgba(0,229,255,.10); }
+  button {
+    font: inherit; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
+    color: #04263f; background: linear-gradient(180deg, #81d4fa, #29b6f6);
+    border: none; border-radius: 999px; padding: 14px 34px; font-size: clamp(15px, 2vw, 19px);
+    cursor: pointer; box-shadow: 0 6px 0 #0277bd, 0 12px 26px rgba(0,0,0,.45);
+    transition: transform .06s ease, box-shadow .06s ease;
+  }
+  button:hover { transform: translateY(-2px); }
+  button:active { transform: translateY(3px); box-shadow: 0 2px 0 #0277bd, 0 6px 14px rgba(0,0,0,.45); }
+  button.ghost {
+    background: transparent; color: var(--ink); border: 2px solid rgba(234,246,255,.5);
+    box-shadow: none; padding: 10px 22px; font-size: 14px;
+  }
+  #hud {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 4;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    padding: 12px 16px; pointer-events: none; gap: 8px;
+  }
+  .hud-box { background: rgba(5,13,29,.55); border: 1px solid rgba(79,195,247,.3); border-radius: 12px; padding: 6px 14px; text-align: center; min-width: 96px; }
+  .hud-box .label { font-size: 10px; letter-spacing: 2px; color: #9fd8f5; text-transform: uppercase; }
+  .hud-box .val { font-size: clamp(19px, 2.6vw, 27px); font-weight: 900; line-height: 1.1; }
+  #comboBox .val { color: var(--gold); }
+  #timeBox .val.low { color: var(--danger); animation: blink .5s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: .35; } }
+  #comboBarWrap { height: 6px; background: rgba(255,255,255,.15); border-radius: 99px; margin-top: 5px; overflow: hidden; }
+  #comboBar { height: 100%; width: 0%; background: linear-gradient(90deg, #ffd54f, #ff9100); border-radius: 99px; transition: width .12s linear; }
+  #feverBanner {
+    position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 4;
+    font-size: clamp(18px, 3vw, 30px); font-weight: 900; letter-spacing: 3px; color: #ffe082;
+    text-shadow: 0 0 18px rgba(255,213,79,.8); pointer-events: none;
+    animation: pulse .4s ease-in-out infinite alternate;
+  }
+  @keyframes pulse { from { transform: translateX(-50%) scale(1); } to { transform: translateX(-50%) scale(1.08); } }
+  #cornerBtns { position: absolute; bottom: 10px; right: 12px; z-index: 6; display: flex; gap: 8px; }
+  #cornerBtns button { padding: 7px 12px; font-size: 12px; box-shadow: none; background: rgba(5,13,29,.6); color: var(--ink); border: 1px solid rgba(234,246,255,.35); }
+  #board { width: min(420px, 92%); background: rgba(5,13,29,.6); border: 1px solid rgba(79,195,247,.3); border-radius: 12px; padding: 10px 14px; }
+  #board h3 { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #9fd8f5; margin-bottom: 6px; }
+  #board ol { list-style: none; text-align: left; font-size: 14px; }
+  #board li { display: flex; justify-content: space-between; padding: 3px 2px; border-bottom: 1px dashed rgba(234,246,255,.12); }
+  #board li:last-child { border-bottom: none; }
+  #board li.me { color: var(--gold); font-weight: 800; }
+  #board .empty { opacity: .6; font-style: italic; }
+  #finalScore { font-size: clamp(38px, 7vw, 64px); font-weight: 900; color: var(--gold); line-height: 1; text-shadow: 0 0 26px rgba(255,213,79,.5); }
+  #rankTitle { font-size: clamp(16px, 2.4vw, 23px); font-weight: 800; letter-spacing: 2px; color: #4fc3f7; text-transform: uppercase; }
+  #nameRow { display: flex; gap: 8px; align-items: center; justify-content: center; }
+  #nameInput {
+    font: inherit; font-size: 18px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase;
+    text-align: center; width: 110px; padding: 9px 8px; border-radius: 10px;
+    border: 2px solid rgba(79,195,247,.6); background: rgba(5,13,29,.7); color: var(--ink); outline: none;
+  }
+  #saveMsg { font-size: 13px; color: #a5d6a7; min-height: 16px; }
+  #foot { margin-top: 10px; font-size: 12px; color: #7fa8c9; text-align: center; max-width: 960px; line-height: 1.5; }
+  #foot b { color: #bfe6ff; }
+  #autotest-result { display: none; }
+  @media (max-width: 640px) {
+    .hud-box { min-width: 76px; padding: 5px 9px; }
+    #board { width: 94%; }
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-box"><div class="label">Score</div><div class="val" id="scoreVal">0</div></div>
+    <div class="hud-box" id="comboBox"><div class="label">Combo &times;<span id="multVal">1</span></div><div class="val" id="comboVal">0</div><div id="comboBarWrap"><div id="comboBar"></div></div></div>
+    <div class="hud-box" id="timeBox"><div class="label">Time</div><div class="val" id="timeVal">60</div></div>
+  </div>
+  <div id="feverBanner" class="hidden">🔥 FEVER ×2 🔥</div>
+
+  <!-- START SCREEN -->
+  <div id="menu" class="overlay">
+    <h1><span class="small">Cloud9 × JetBrains · Sky's the Limit</span>Booth Blaster</h1>
+    <p class="tag">You have <b>60 seconds</b> on the booth screen. Blast sky orbs, chain combos,
+      dodge the storm — and chase the top of the leaderboard before the crowd does.</p>
+    <div class="rules">
+      <span class="chip">🔵 Orb +10</span>
+      <span class="chip gold">⭐ Golden Star +50</span>
+      <span class="chip cyan">🕐 Slow-Mo orb</span>
+      <span class="chip bad">⛈ Storm −15 &amp; breaks combo</span>
+      <span class="chip">🔥 12 combo = FEVER ×2</span>
+    </div>
+    <button id="startBtn">▶ Start — 60s</button>
+    <div id="board">
+      <h3>🏆 Booth Leaderboard</h3>
+      <ol id="boardList"><li class="empty">No scores yet — be the first legend.</li></ol>
+    </div>
+    <p class="tag" style="font-size:12px;opacity:.75">Mouse or touch to shoot · P pauses · M mutes · Best score: <b id="bestVal">0</b></p>
+  </div>
+
+  <!-- GAME OVER SCREEN -->
+  <div id="gameover" class="overlay hidden">
+    <h2>Time's Up!</h2>
+    <div id="finalScore">0</div>
+    <div id="rankTitle">Rookie</div>
+    <p class="tag" id="overMsg">Good run.</p>
+    <div id="nameRow">
+      <input id="nameInput" maxlength="3" value="ACE" aria-label="Your initials">
+      <button id="saveBtn" style="padding:10px 20px;font-size:14px">Save Score</button>
+    </div>
+    <div id="saveMsg"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+      <button id="againBtn">↻ Play Again</button>
+      <button id="menuBtn" class="ghost">Menu</button>
+    </div>
+  </div>
+
+  <!-- PAUSE SCREEN -->
+  <div id="paused" class="overlay hidden">
+    <h2>Paused</h2>
+    <p class="tag">Take a breath. The sky will wait.</p>
+    <button id="resumeBtn">▶ Resume</button>
+  </div>
+
+  <div id="cornerBtns">
+    <button id="muteBtn" title="Mute (M)">🔊 Sound</button>
+    <button id="pauseBtn" title="Pause (P)">⏸ Pause</button>
+  </div>
+</div>
+
+<p id="foot">Built for the <b>Cloud9 × JetBrains "Sky's The Limit" Hackathon 2026</b> — Category 3: Event Mini Game.
+Original art, music-free synth SFX, zero external assets. Runs offline, single file, no build step.</p>
+<div id="autotest-result"></div>
+
+<script>
+"use strict";
+/* ============================================================
+   SKY'S THE LIMIT: BOOTH BLASTER
+   60-second arcade target shooter for the Cloud9 booth.
+   Single file, no dependencies, no external assets.
+   All art is drawn in canvas; all SFX are WebAudio synth.
+   ============================================================ */
+
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+const W = 960, H = 600;
+
+/* ---------- helpers ---------- */
+const $ = id => document.getElementById(id);
+const rand = (a, b) => a + Math.random() * (b - a);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const TAU = Math.PI * 2;
+
+/* ---------- persistent store (localStorage w/ memory fallback) ---------- */
+const store = (() => {
+  let mem = {};
+  let ok = false;
+  try { localStorage.setItem('__t', '1'); localStorage.removeItem('__t'); ok = true; } catch (e) { ok = false; }
+  return {
+    get(k) { try { return ok ? localStorage.getItem(k) : (mem[k] ?? null); } catch (e) { return mem[k] ?? null; } },
+    set(k, v) { try { if (ok) localStorage.setItem(k, v); else mem[k] = v; } catch (e) { mem[k] = v; } }
+  };
+})();
+const LB_KEY = 'skyslimit_boothblaster_scores_v1';
+const BEST_KEY = 'skyslimit_boothblaster_best_v1';
+
+function loadScores() {
+  try { return JSON.parse(store.get(LB_KEY) || '[]'); } catch (e) { return []; }
+}
+function saveScores(list) { store.set(LB_KEY, JSON.stringify(list.slice(0, 8))); }
+function bestScore() { return parseInt(store.get(BEST_KEY) || '0', 10) || 0; }
+
+/* ---------- audio (WebAudio synth, lazy init, safe in headless) ---------- */
+let AC = null, muted = false;
+function audio() {
+  if (muted) return null;
+  try {
+    if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    return AC;
+  } catch (e) { return null; }
+}
+function tone(freq, dur, type, vol, slideTo) {
+  const ac = audio(); if (!ac) return;
+  try {
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = type || 'sine'; o.frequency.setValueAtTime(freq, ac.currentTime);
+    if (slideTo) o.frequency.exponentialRampToValueAtTime(slideTo, ac.currentTime + dur);
+    g.gain.setValueAtTime(vol || 0.18, ac.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, ac.currentTime + dur);
+    o.connect(g); g.connect(ac.destination);
+    o.start(); o.stop(ac.currentTime + dur);
+  } catch (e) { /* audio is best-effort */ }
+}
+const sfx = {
+  pop(mult)   { tone(520 + mult * 60, 0.09, 'sine', 0.20, 880 + mult * 60); },
+  gold()      { tone(880, 0.12, 'triangle', 0.22, 1320); setTimeout(() => tone(1320, 0.16, 'triangle', 0.20, 1760), 70); },
+  storm()     { tone(160, 0.25, 'sawtooth', 0.16, 60); },
+  slow()      { tone(660, 0.18, 'sine', 0.18, 440); tone(990, 0.18, 'sine', 0.12, 660); },
+  fever()     { [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => tone(f, 0.14, 'square', 0.12), i * 70)); },
+  over()      { [392, 330, 262].forEach((f, i) => setTimeout(() => tone(f, 0.22, 'triangle', 0.18), i * 130)); },
+  click()     { tone(700, 0.05, 'square', 0.10); }
+};
+
+/* ---------- game state ---------- */
+const GAME_LEN = 60;
+let state = 'menu';           // menu | playing | paused | over
+let score = 0, combo = 0, mult = 1;
+let timeLeft = GAME_LEN, elapsed = 0;
+let targets = [], particles = [], popups = [], clouds = [];
+let spawnTimer = 0, feverTimer = 0, slowTimer = 0;
+let shots = 0, hits = 0, bestCombo = 0;
+let lastTs = 0, timeScale = 1;
+let savedThisRun = false;
+
+/* decorative background clouds */
+for (let i = 0; i < 7; i++) clouds.push({ x: rand(0, W), y: rand(20, 220), s: rand(0.5, 1.3), v: rand(6, 18) });
+
+function difficulty() { // 0..1 across the 60s
+  return clamp(elapsed / GAME_LEN, 0, 1);
+}
+function spawnInterval() {
+  const base = 900 - 550 * difficulty();        // 900ms -> 350ms
+  return feverTimer > 0 ? base * 0.55 : base;
+}
+function spawnTarget() {
+  const d = difficulty();
+  const r = Math.random();
+  let type = 'orb';
+  if (r < 0.04 + 0.02 * (feverTimer > 0 ? 1 : 0)) type = 'slow';
+  else if (r < 0.04 + 0.08 + (feverTimer > 0 ? 0.08 : 0)) type = 'gold';
+  else if (r < 0.12 + 0.08 + 0.13 * d) type = 'storm';
+  const fromLeft = Math.random() < 0.5;
+  const speed = (type === 'gold' ? rand(150, 240) : rand(60, 140)) * (1 + 0.9 * d);
+  const t = {
+    type,
+    x: fromLeft ? -50 : W + 50,
+    y: rand(90, H - 120),
+    vx: (fromLeft ? 1 : -1) * speed,
+    vy: rand(-35, 35),
+    r: type === 'gold' ? rand(19, 25) : type === 'storm' ? rand(30, 40) : rand(26, 38),
+    born: performance.now(),
+    wob: rand(0, TAU),
+    wobSpeed: rand(1.5, 3.5),
+    hue: type === 'orb' ? rand(195, 215) : 0
+  };
+  targets.push(t);
+}
+function burst(x, y, color, n) {
+  for (let i = 0; i < (n || 14); i++) {
+    const a = rand(0, TAU), sp = rand(60, 260);
+    particles.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: rand(0.35, 0.7), max: 0.7, color, r: rand(2, 5) });
+  }
+}
+function popup(x, y, text, color) {
+  popups.push({ x, y, text, color, life: 0.9, max: 0.9 });
+}
+
+/* ---------- scoring ---------- */
+function rankFor(s) {
+  if (s >= 2500) return 'Sky Legend';
+  if (s >= 1800) return 'Booth Hero';
+  if (s >= 1200) return 'Pro Shooter';
+  if (s >= 700)  return 'Rising Star';
+  if (s >= 300)  return 'Sharp Eye';
+  return 'Rookie';
+}
+function overMessage(s) {
+  if (s >= 2500) return 'Unreal. The whole booth just saw that.';
+  if (s >= 1800) return 'Booth Hero — that run belongs on the big screen.';
+  if (s >= 1200) return 'Pro level. One more run and the board is yours.';
+  if (s >= 700)  return 'Solid run — your aim is warming up.';
+  if (s >= 300)  return 'Not bad. Chain those combos and watch the score fly.';
+  return 'Warm-up done. Now go chase the board.';
+}
+function applyHit(t) {
+  hits++;
+  combo++;
+  bestCombo = Math.max(bestCombo, combo);
+  mult = clamp(1 + Math.floor(combo / 3), 1, 5);
+  const feverMult = feverTimer > 0 ? 2 : 1;
+  if (t.type === 'orb') {
+    const pts = 10 * mult * feverMult;
+    score += pts; popup(t.x, t.y - t.r - 6, '+' + pts, '#7fd4ff'); burst(t.x, t.y, '#4fc3f7'); sfx.pop(mult);
+  } else if (t.type === 'gold') {
+    const pts = 50 * mult * feverMult;
+    score += pts; popup(t.x, t.y - t.r - 6, '+' + pts + ' ★', '#ffd54f'); burst(t.x, t.y, '#ffd54f', 22); sfx.gold();
+  } else if (t.type === 'slow') {
+    slowTimer = 4; popup(t.x, t.y - t.r - 6, 'SLOW-MO!', '#84ffff'); burst(t.x, t.y, '#00e5ff', 18); sfx.slow();
+  }
+  if (combo === 12 && feverTimer <= 0) {
+    feverTimer = 5;
+    $('feverBanner').classList.remove('hidden');
+    sfx.fever();
+  }
+}
+function applyStorm(t) {
+  score = Math.max(0, score - 15);
+  combo = 0; mult = 1;
+  popup(t.x, t.y - t.r - 6, '−15 ⛈', '#ff8a80'); burst(t.x, t.y, '#ff5252', 18); sfx.storm();
+}
+function applyMiss() {
+  if (combo >= 6) popup(lastShotX, lastShotY, 'combo lost', '#b0bec5');
+  combo = 0; mult = 1;
+}
+
+/* ---------- input ---------- */
+let lastShotX = 0, lastShotY = 0;
+function canvasPos(e) {
+  const rect = canvas.getBoundingClientRect();
+  const cx = (e.clientX - rect.left) * (W / rect.width);
+  const cy = (e.clientY - rect.top) * (H / rect.height);
+  return { x: cx, y: cy };
+}
+function shoot(e) {
+  if (state !== 'playing') return;
+  const p = canvasPos(e);
+  lastShotX = p.x; lastShotY = p.y;
+  shots++;
+  // topmost = last spawned among hits
+  for (let i = targets.length - 1; i >= 0; i--) {
+    const t = targets[i];
+    const dx = p.x - t.x, dy = p.y - t.y;
+    if (dx * dx + dy * dy <= (t.r + 6) * (t.r + 6)) {
+      targets.splice(i, 1);
+      if (t.type === 'storm') applyStorm(t); else applyHit(t);
+      updateHUD();
+      return;
+    }
+  }
+  applyMiss();
+  updateHUD();
+}
+canvas.addEventListener('pointerdown', shoot);
+
+/* ---------- HUD / screens ---------- */
+function updateHUD() {
+  $('scoreVal').textContent = score;
+  $('comboVal').textContent = combo;
+  $('multVal').textContent = mult;
+  $('timeVal').textContent = Math.ceil(timeLeft);
+  $('timeVal').classList.toggle('low', timeLeft <= 10);
+  $('comboBar').style.width = clamp(combo / 12 * 100, 0, 100) + '%';
+}
+function renderBoard() {
+  const list = loadScores();
+  const el = $('boardList');
+  if (!list.length) { el.innerHTML = '<li class="empty">No scores yet — be the first legend.</li>'; return; }
+  el.innerHTML = list.map((s, i) =>
+    `<li${s.me ? ' class="me"' : ''}><span>${i + 1}. ${s.name}</span><span>${s.score.toLocaleString()}</span></li>`
+  ).join('');
+}
+function show(id) { $(id).classList.remove('hidden'); }
+function hide(id) { $(id).classList.add('hidden'); }
+
+function startGame() {
+  score = 0; combo = 0; mult = 1; timeLeft = GAME_LEN; elapsed = 0;
+  targets = []; particles = []; popups = [];
+  spawnTimer = 0; feverTimer = 0; slowTimer = 0;
+  shots = 0; hits = 0; bestCombo = 0; savedThisRun = false;
+  hide('menu'); hide('gameover'); hide('paused'); hide('feverBanner');
+  show('hud'); updateHUD();
+  state = 'playing';
+  sfx.click();
+}
+function endGame() {
+  state = 'over';
+  hide('hud'); hide('feverBanner');
+  $('finalScore').textContent = score.toLocaleString();
+  $('rankTitle').textContent = rankFor(score);
+  $('overMsg').textContent = overMessage(score) + ` (${hits}/${shots} hits · best combo ${bestCombo})`;
+  $('saveMsg').textContent = '';
+  $('saveBtn').disabled = false;
+  if (score > bestScore()) store.set(BEST_KEY, String(score));
+  show('gameover');
+  sfx.over();
+}
+function saveScore() {
+  if (savedThisRun) return;
+  const name = ($('nameInput').value || 'ACE').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3) || 'ACE';
+  const list = loadScores();
+  list.push({ name, score, date: new Date().toISOString().slice(0, 10), me: true });
+  list.sort((a, b) => b.score - a.score);
+  saveScores(list);
+  savedThisRun = true;
+  $('saveMsg').textContent = 'Saved — you are #' + (list.findIndex(s => s.me && s.score === score) + 1) + ' on the board.';
+  $('saveBtn').disabled = true;
+  renderBoard();
+}
+function togglePause() {
+  if (state === 'playing') { state = 'paused'; show('paused'); }
+  else if (state === 'paused') { state = 'playing'; hide('paused'); lastTs = performance.now(); }
+}
+function toggleMute() {
+  muted = !muted;
+  $('muteBtn').textContent = muted ? '🔇 Muted' : '🔊 Sound';
+}
+function toMenu() {
+  state = 'menu';
+  hide('gameover'); hide('paused'); hide('hud'); hide('feverBanner');
+  $('bestVal').textContent = bestScore().toLocaleString();
+  renderBoard();
+  show('menu');
+}
+
+$('startBtn').addEventListener('click', startGame);
+$('againBtn').addEventListener('click', startGame);
+$('menuBtn').addEventListener('click', toMenu);
+$('saveBtn').addEventListener('click', saveScore);
+$('resumeBtn').addEventListener('click', togglePause);
+$('pauseBtn').addEventListener('click', togglePause);
+$('muteBtn').addEventListener('click', toggleMute);
+$('nameInput').addEventListener('keydown', e => { if (e.key === 'Enter') saveScore(); e.stopPropagation(); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') { if (state === 'playing' || state === 'paused') togglePause(); }
+  if (e.key === 'm' || e.key === 'M') toggleMute();
+  if (e.key === 'Enter' && state === 'menu') startGame();
+});
+
+/* ---------- drawing ---------- */
+function drawStar(x, y, r, rot) {
+  ctx.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const rr = i % 2 === 0 ? r : r * 0.45;
+    const a = rot + i * Math.PI / 5 - Math.PI / 2;
+    const px = x + Math.cos(a) * rr, py = y + Math.sin(a) * rr;
+    if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  }
+  ctx.closePath();
+}
+function drawCloud(x, y, s, color) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.arc(x, y, 22 * s, 0, TAU); ctx.arc(x + 20 * s, y - 8 * s, 18 * s, 0, TAU);
+  ctx.arc(x + 42 * s, y, 20 * s, 0, TAU); ctx.arc(x + 20 * s, y + 6 * s, 20 * s, 0, TAU);
+  ctx.fill();
+}
+function drawTarget(t, now) {
+  const age = (now - t.born) / 1000;
+  const pulse = 1 + 0.08 * Math.sin(age * 6 + t.wob);
+  const r = t.r * pulse;
+  ctx.save();
+  ctx.translate(t.x, t.y);
+  if (t.type === 'orb') {
+    const g = ctx.createRadialGradient(-r * 0.3, -r * 0.3, r * 0.1, 0, 0, r);
+    g.addColorStop(0, '#e1f5fe'); g.addColorStop(0.45, '#4fc3f7'); g.addColorStop(1, '#0277bd');
+    ctx.shadowColor = '#4fc3f7'; ctx.shadowBlur = 22;
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.arc(0, 0, r * 0.72, 0, TAU); ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,.9)';
+    ctx.beginPath(); ctx.arc(-r * 0.32, -r * 0.35, r * 0.16, 0, TAU); ctx.fill();
+  } else if (t.type === 'gold') {
+    ctx.shadowColor = '#ffd54f'; ctx.shadowBlur = 26;
+    ctx.fillStyle = '#ffd54f';
+    drawStar(0, 0, r * 1.15, age * 1.5); ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#fff8e1'; drawStar(0, 0, r * 0.55, age * 1.5); ctx.fill();
+  } else if (t.type === 'storm') {
+    ctx.shadowColor = '#37474f'; ctx.shadowBlur = 14;
+    drawCloud(0, 0, r / 26, '#455a64');
+    ctx.shadowBlur = 0;
+    drawCloud(-4, 2, r / 30, '#546e7a');
+    ctx.fillStyle = '#eceff1'; ctx.beginPath(); ctx.arc(-r * 0.25, -r * 0.15, r * 0.12, 0, TAU); ctx.fill();
+    // lightning flicker
+    if (Math.sin(age * 9) > 0.55) {
+      ctx.strokeStyle = '#ffeb3b'; ctx.lineWidth = 3; ctx.beginPath();
+      ctx.moveTo(0, r * 0.5); ctx.lineTo(-6, r * 0.95); ctx.lineTo(2, r * 0.95); ctx.lineTo(-3, r * 1.4); ctx.stroke();
+    }
+  } else if (t.type === 'slow') {
+    ctx.shadowColor = '#00e5ff'; ctx.shadowBlur = 22;
+    ctx.fillStyle = '#00b8d4'; ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.strokeStyle = '#e0f7fa'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(0, 0, r * 0.7, 0, TAU); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -r * 0.45); ctx.moveTo(0, 0); ctx.lineTo(r * 0.3, 0); ctx.stroke();
+  }
+  ctx.restore();
+}
+function drawBackground(now) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#0b1e3a'); g.addColorStop(0.55, '#123a6b'); g.addColorStop(1, '#1b4a7a');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // stars
+  ctx.fillStyle = 'rgba(255,255,255,.75)';
+  for (let i = 0; i < 40; i++) {
+    const sx = (i * 173) % W, sy = (i * 97) % 200;
+    ctx.globalAlpha = 0.25 + 0.35 * Math.abs(Math.sin(now / 900 + i));
+    ctx.fillRect(sx, sy, 2, 2);
+  }
+  ctx.globalAlpha = 1;
+  // drifting clouds
+  for (const c of clouds) {
+    drawCloud(c.x, c.y, c.s, 'rgba(255,255,255,.07)');
+  }
+  // skyline silhouette
+  ctx.fillStyle = 'rgba(5,13,29,.55)';
+  let x = 0;
+  for (let i = 0; i < 14; i++) {
+    const bw = 52 + ((i * 37) % 40), bh = 34 + ((i * 53) % 66);
+    ctx.fillRect(x, H - bh, bw, bh);
+    x += bw + 6;
+  }
+  // fever tint
+  if (feverTimer > 0) {
+    ctx.fillStyle = 'rgba(255,180,0,.07)';
+    ctx.fillRect(0, 0, W, H);
+  }
+  // slow-mo tint
+  if (slowTimer > 0) {
+    ctx.fillStyle = 'rgba(0,229,255,.06)';
+    ctx.fillRect(0, 0, W, H);
+  }
+}
+
+/* ---------- main loop ---------- */
+function step(dtMs, now) {
+  const dt = dtMs / 1000 * timeScale;
+  const slowFactor = slowTimer > 0 ? 0.45 : 1;
+
+  if (state === 'playing') {
+    elapsed += dt;
+    timeLeft = Math.max(0, GAME_LEN - elapsed);
+    if (feverTimer > 0) { feverTimer -= dt; if (feverTimer <= 0) hide('feverBanner'); }
+    if (slowTimer > 0) slowTimer -= dt;
+    spawnTimer -= dtMs;
+    if (spawnTimer <= 0) { spawnTarget(); spawnTimer = spawnInterval(); }
+    // move targets
+    for (let i = targets.length - 1; i >= 0; i--) {
+      const t = targets[i];
+      t.x += t.vx * dt * slowFactor;
+      t.wob += dt * t.wobSpeed;
+      t.y += Math.sin(t.wob) * 14 * dt + t.vy * dt * slowFactor * 0.4;
+      if (t.x < -90 || t.x > W + 90 || t.y < -80 || t.y > H + 80) targets.splice(i, 1);
+    }
+    if (Math.floor(elapsed) !== Math.floor(elapsed - dt)) updateHUD();
+    if (timeLeft <= 0) endGame();
+  }
+
+  // particles + popups always animate
+  for (let i = particles.length - 1; i >= 0; i--) {
+    const p = particles[i];
+    p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 160 * dt; p.life -= dt;
+    if (p.life <= 0) particles.splice(i, 1);
+  }
+  for (let i = popups.length - 1; i >= 0; i--) {
+    const p = popups[i];
+    p.y -= 42 * dt; p.life -= dt;
+    if (p.life <= 0) popups.splice(i, 1);
+  }
+  for (const c of clouds) { c.x += c.v * dt; if (c.x > W + 80) c.x = -80; }
+
+  // draw
+  drawBackground(now);
+  for (const t of targets) drawTarget(t, now);
+  for (const p of particles) {
+    ctx.globalAlpha = clamp(p.life / p.max, 0, 1);
+    ctx.fillStyle = p.color;
+    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, TAU); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  ctx.textAlign = 'center';
+  ctx.font = '800 19px "Segoe UI", system-ui, sans-serif';
+  for (const p of popups) {
+    ctx.globalAlpha = clamp(p.life / p.max, 0, 1);
+    ctx.fillStyle = p.color;
+    ctx.fillText(p.text, p.x, p.y);
+  }
+  ctx.globalAlpha = 1;
+}
+function frame(ts) {
+  requestAnimationFrame(frame);
+  const now = ts || performance.now();
+  const dtMs = Math.min(100, now - (lastTs || now));
+  lastTs = now;
+  step(dtMs, now);
+}
+
+/* ---------- autotest / demo hooks (no effect on normal play) ---------- */
+const params = new URLSearchParams(location.search);
+function autotestTick() {
+  if (state !== 'playing') return;
+  // click the first live non-storm target, else a golden one
+  const t = targets.find(t => t.type !== 'storm') || targets[0];
+  if (t) {
+    const rect = canvas.getBoundingClientRect();
+    canvas.dispatchEvent(new PointerEvent('pointerdown', {
+      clientX: rect.left + (t.x / W) * rect.width,
+      clientY: rect.top + (t.y / H) * rect.height,
+      bubbles: true
+    }));
+  }
+}
+if (params.has('autotest')) {
+  timeScale = 1; // manual stepping below advances 100ms game time per 25ms tick
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      startGame();
+      let tick = 0;
+      const iv = setInterval(() => {
+        step(100, performance.now()); // 100ms game time per tick
+        tick++;
+        if (tick % 4 === 0) autotestTick(); // aim roughly every 400ms game time
+        if (state === 'over') {
+          clearInterval(iv);
+          // auto-save to prove leaderboard write path
+          try { $('nameInput').value = 'BOT'; saveScore(); } catch (e) {}
+          const lb = loadScores();
+          const ok = score > 0 && hits > 0 && lb.length > 0 && lb[0].score === score;
+          $('autotest-result').textContent =
+            (ok ? 'AUTOTEST PASS' : 'AUTOTEST FAIL') +
+            ' score=' + score + ' hits=' + hits + '/' + shots +
+            ' bestCombo=' + bestCombo + ' leaderboard=' + lb.length +
+            ' top=' + (lb[0] ? lb[0].score : 0);
+        }
+      }, 25);
+    }, 300);
+  });
+} else if (params.has('demo')) {
+  window.addEventListener('load', () => setTimeout(startGame, 400));
+}
+
+/* ---------- init ---------- */
+$('bestVal').textContent = bestScore().toLocaleString();
+renderBoard();
+if (!params.has('autotest')) requestAnimationFrame(frame);
+</script>
+</body>
+</html>
