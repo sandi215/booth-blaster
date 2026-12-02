@@ -13,7 +13,7 @@ A 60-second arcade target shooter built for the **Cloud9 × JetBrains "Sky's The
 You have **60 seconds** on the booth screen. Click / tap the targets as they fly across the sky:
 
 | Target | Effect |
-|---|---|
+| --- | --- |
 | 🔵 Sky Orb | **+10** points |
 | ⭐ Golden Star (rare, fast) | **+50** points |
 | 🕐 Slow-Mo Orb | Slows all targets for 4s |
@@ -63,7 +63,14 @@ The game ships with a built-in self-play test. Open `index.html?autotest=1` in a
 an automated bot plays a full 60-second round (aiming at real targets through real pointer
 events), then reports `AUTOTEST PASS/FAIL` with score, hit rate, and leaderboard state.
 Verified headless in Chromium: **PASS — score 4,040, 81/101 hits, best combo 25, leaderboard saved**.
+Re-verified 2 Dec 2026 after the IntelliJ IDEA inspection fixes: **PASS — score 4,425, 86/97 hits, best combo 40, leaderboard saved**.
 See `METHODOLOGY.md` for the full verification log.
+
+## Demo video
+
+`video/booth-blaster-demo-90s.mp4` — 92 seconds, 1280×720, English narration
+with synced on-screen captions, real recorded gameplay (not a mock-up).
+YouTube link: *pending upload* (upload needs the author's YouTube account).
 
 ## License
 
