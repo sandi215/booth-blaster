@@ -1,0 +1,69 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>392</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('timeVal')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>393</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('timeVal')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>460</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('saveBtn')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>463</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('muteBtn')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>464</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('nameInput')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>676</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('bestVal')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>12</length>
+</problem>
+</problems>
