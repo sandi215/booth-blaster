@@ -1,0 +1,71 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md</file>
+  <line>52</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Did you mean the noun or adjective slo-mo (= slow motion)?</description>
+  <highlighted_element>slow-mo</highlighted_element>
+  <language>Markdown</language>
+  <offset>47</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/METHODOLOGY.md</file>
+  <line>8</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/METHODOLOGY.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>This word is normally spelled with a hyphen.</description>
+  <highlighted_element>mini game</highlighted_element>
+  <language>Markdown</language>
+  <offset>22</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/METHODOLOGY.md</file>
+  <line>37</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/METHODOLOGY.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Did you mean the noun or adjective slo-mo (= slow motion)?</description>
+  <highlighted_element>Slow-Mo</highlighted_element>
+  <language>Markdown</language>
+  <offset>4</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/METHODOLOGY.md</file>
+  <line>89</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/METHODOLOGY.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>A determiner may be missing.</description>
+  <highlighted_element>· best</highlighted_element>
+  <language>Markdown</language>
+  <offset>61</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/METHODOLOGY.md</file>
+  <line>117</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/METHODOLOGY.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Use a comma before 'and' if it connects two independent clauses (unless they are closely connected and short).</description>
+  <highlighted_element>and</highlighted_element>
+  <language>Markdown</language>
+  <offset>64</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>65</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>A determiner may be missing.</description>
+  <highlighted_element>, best</highlighted_element>
+  <language>Markdown</language>
+  <offset>64</offset>
+  <length>6</length>
+</problem>
+</problems>
