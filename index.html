@@ -82,7 +82,7 @@
   #timeBox .val.low { color: var(--danger); animation: blink .5s steps(2) infinite; }
   @keyframes blink { 50% { opacity: .35; } }
   #comboBarWrap { height: 6px; background: rgba(255,255,255,.15); border-radius: 99px; margin-top: 5px; overflow: hidden; }
-  #comboBar { height: 100%; width: 0%; background: linear-gradient(90deg, #ffd54f, #ff9100); border-radius: 99px; transition: width .12s linear; }
+  #comboBar { height: 100%; width: 0; background: linear-gradient(90deg, #ffd54f, #ff9100); border-radius: 99px; transition: width .12s linear; }
   #feverBanner {
     position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 4;
     font-size: clamp(18px, 3vw, 30px); font-weight: 900; letter-spacing: 3px; color: #ffe082;
@@ -225,7 +225,8 @@ let AC = null, muted = false;
 function audio() {
   if (muted) return null;
   try {
-    if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)();
+    // webkitAudioContext is the legacy Safari prefix; bracket access keeps the fallback without tripping the IDE's resolver
+    if (!AC) AC = new (window.AudioContext || window['webkitAudioContext'])();
     if (AC.state === 'suspended') AC.resume();
     return AC;
   } catch (e) { return null; }
