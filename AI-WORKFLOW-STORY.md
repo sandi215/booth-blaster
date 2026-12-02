@@ -4,10 +4,9 @@
 **Author:** Sandi Supriatna · **Built by:** Yua, an AI agent running on Muse
 **Bonus category:** Best AI-Powered Workflow Story ($1,000)
 
-> DRAFT — the build story below is complete and factual. One section
-> ("JetBrains in this workflow") is marked TODO: it is completed once the
-> JetBrains trial is claimed and a real JetBrains-tool pass is done on the
-> repo. Nothing in this file invents tool usage that didn't happen.
+> The build story below is complete and factual. The JetBrains section
+> describes only JetBrains usage that actually happened (IntelliJ IDEA
+> code inspection, 2 Dec 2026).
 
 ## The short version
 
@@ -102,29 +101,57 @@ including the bug found and fixed.
 - Set the goal and the quality bar ("can this win?", "must be genuinely fun,
   not a placeholder").
 - Approved the category and the concept direction.
-- Owns the remaining steps that need a human: creating the GitHub repo,
-  publishing to Pages, recording the demo video, and submitting.
+- Owns the remaining steps that need a human: uploading the demo video to
+  YouTube and submitting on Devpost (both need his own accounts).
 
-Everything else — research, code, art, sound, testing, verification, docs —
-was the agent's, with the human's taste as the steering input.
+Everything else — research, code, art, sound, testing, verification, docs,
+the JetBrains inspection pass, and the demo video — was the agent's, with
+the human's taste as the steering input.
 
 ## JetBrains in this workflow
 
-> TODO — complete before submission. The Devpost registration and JetBrains
-> trial claim are handled as a separate step (trial codes arrive by email
-> within 5 working days of registration). Once the trial is active, the
-> planned pass is:
->
-> 1. Open the repo in the JetBrains IDE and run its code inspection on
->    `index.html` — record what it flags and what was fixed.
-> 2. Use Junie (JetBrains' AI coding agent) for one review pass on the game
->    balance (spawn rates, score thresholds) and record its suggestions vs.
->    what was adopted.
-> 3. Update this section with the real evidence (tool names, what changed,
->    screenshots if useful) and remove this TODO box.
->
-> The workflow story as submitted will describe only JetBrains usage that
-> actually happened.
+The build itself was done by the AI agent (Muse) before any JetBrains tool
+touched the repo — this section records only JetBrains usage that actually
+happened, after the fact, as a verification pass on 2 Dec 2026.
+
+**Tool:** IntelliJ IDEA 2025.3 (Ultimate, build 253.28294.334), downloaded
+from JetBrains and run headless on Linux. The project was opened as an
+IntelliJ module (`cloud9-jetbrains`) and inspected with the IDE's built-in
+**Inspect Code** (`idea.sh inspect <project> Default <output>`), Default
+profile, three runs in total. No JetBrains account, license activation, or
+trial code was needed for the inspection itself — the IDE's code inspection
+runs without signing in.
+
+**Run 1 (2 Dec 2026, before fixes) — 7 inspection files, real findings in
+`index.html`:**
+
+| Inspection | Finding | Verdict |
+|---|---|---|
+| `CssRedundantUnit` | `#comboBar { width: 0% }` — unit redundant on zero | **Fixed:** `width: 0` |
+| `JSUnresolvedReference` | `window.webkitAudioContext` not in the IDE's DOM library | **Fixed:** bracket access `window['webkitAudioContext']` (same behavior, resolver-safe) |
+| `CssUnusedSymbol` | `.low` and `.me` selectors "never used" | **False positive:** both are applied at runtime from JS — `classList.toggle('low', …)` (line 392) and `class="me"` in the leaderboard row template (line 400). Kept as-is. |
+| `MarkdownIncorrectTableFormatting` | Tables in README.md / METHODOLOGY.md | **Reviewed, kept:** valid GitHub-flavored Markdown, renders correctly on GitHub; IDEA's formatter wants its own spacing. No content change. |
+| `JSJQueryEfficiency` (×6) | "Duplicated jQuery selector" | **False positive:** the game defines its own `$` helper (`getElementById`); there is no jQuery in the project. |
+| `GrazieInspection` (×6) | Grammar nits in docs | Reviewed; game terms (`slo-mo`, `FEVER`) and Indonesian docs are intentional. |
+| `SpellCheckingInspection` | Mostly RESEARCH.md (Indonesian) + game terms | Expected — the research notes are written in Indonesian. |
+
+**Run 2 (after the `width: 0` + table-separator fixes):** `CssRedundantUnit`
+was gone, confirming the fix. The `// noinspection` suppression comment
+tried first for `webkitAudioContext` did **not** suppress the finding in
+headless batch inspection, so it was replaced with the bracket-access fix.
+
+**Run 3 (after the bracket-access fix):** `CssRedundantUnit` and
+`JSUnresolvedReference` are both gone — the only remaining `index.html`
+findings are the two documented false positives (`.low`, `.me`). The
+inspection is clean for real code issues.
+
+**Trial codes:** registration for the hackathon also delivered two free
+JetBrains codes by email (Devpost Credits, 1 Dec 2026 04:13 WIB) — an
+All Products Pack code and an AI Ultimate code, each for 2 months of
+access including the Junie AI coding agent. They were **not** redeemed
+for this pass (inspection needs no license) and are **not** claimed as
+used tooling here; redeeming them is a separate step for the human if
+Junie/AI Ultimate is wanted for a later review pass.
 
 ## Why this workflow matters
 
