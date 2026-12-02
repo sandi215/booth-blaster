@@ -1,0 +1,1890 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>3</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'zoompan'</description>
+  <highlighted_element>zoompan</highlighted_element>
+  <language>Shell Script</language>
+  <offset>49</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>4</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'adelay'</description>
+  <highlighted_element>adelay</highlighted_element>
+  <language>Shell Script</language>
+  <offset>84</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>13</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>43</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>13</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>52</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'borderw'</description>
+  <highlighted_element>borderw</highlighted_element>
+  <language>Shell Script</language>
+  <offset>33</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bordercolor'</description>
+  <highlighted_element>bordercolor</highlighted_element>
+  <language>Shell Script</language>
+  <offset>43</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'boxcolor'</description>
+  <highlighted_element>boxcolor</highlighted_element>
+  <language>Shell Script</language>
+  <offset>67</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'boxborderw'</description>
+  <highlighted_element>boxborderw</highlighted_element>
+  <language>Shell Script</language>
+  <offset>87</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>28</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'infobar'</description>
+  <highlighted_element>infobar</highlighted_element>
+  <language>Shell Script</language>
+  <offset>24</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>29</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'GCROP'</description>
+  <highlighted_element>GCROP</highlighted_element>
+  <language>Shell Script</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>32</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'zoompan'</description>
+  <highlighted_element>zoompan</highlighted_element>
+  <language>Shell Script</language>
+  <offset>101</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>32</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>159</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>32</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>168</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>32</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>183</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>60</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>69</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>84</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>143</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>152</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>167</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>227</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>236</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>251</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>312</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>321</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>336</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>397</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>406</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>35</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>421</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>61</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>70</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>85</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>144</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>153</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>168</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>228</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>237</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>38</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>252</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>41</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>61</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>41</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>70</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>41</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>85</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>41</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>144</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>41</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>153</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>41</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>168</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>45</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'zoompan'</description>
+  <highlighted_element>zoompan</highlighted_element>
+  <language>Shell Script</language>
+  <offset>46</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>48</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'zoompan'</description>
+  <highlighted_element>zoompan</highlighted_element>
+  <language>Shell Script</language>
+  <offset>101</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>48</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'drawtext'</description>
+  <highlighted_element>drawtext</highlighted_element>
+  <language>Shell Script</language>
+  <offset>159</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>48</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'fontfile'</description>
+  <highlighted_element>fontfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>168</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>48</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'textfile'</description>
+  <highlighted_element>textfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>183</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>51</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'nfile'</description>
+  <highlighted_element>nfile</highlighted_element>
+  <language>Shell Script</language>
+  <offset>25</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>59</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'adelay'</description>
+  <highlighted_element>adelay</highlighted_element>
+  <language>Shell Script</language>
+  <offset>23</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>59</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'amix'</description>
+  <highlighted_element>amix</highlighted_element>
+  <language>Shell Script</language>
+  <offset>402</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/video/build-video.sh</file>
+  <line>59</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/video/build-video.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'apad'</description>
+  <highlighted_element>apad</highlighted_element>
+  <language>Shell Script</language>
+  <offset>429</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/upload-booth-blaster.py</file>
+  <line>5</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/upload-booth-blaster.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'whoami'</description>
+  <highlighted_element>whoami</highlighted_element>
+  <language>textmate</language>
+  <offset>34</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/upload-booth-blaster.py</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/upload-booth-blaster.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'urllib'</description>
+  <highlighted_element>urllib</highlighted_element>
+  <language>textmate</language>
+  <offset>7</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/upload-booth-blaster.py</file>
+  <line>23</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/upload-booth-blaster.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'pathlib'</description>
+  <highlighted_element>pathlib</highlighted_element>
+  <language>textmate</language>
+  <offset>5</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/upload-booth-blaster.py</file>
+  <line>174</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/upload-booth-blaster.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'subparsers'</description>
+  <highlighted_element>subparsers</highlighted_element>
+  <language>textmate</language>
+  <offset>21</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md</file>
+  <line>4</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Supriatna'</description>
+  <highlighted_element>Supriatna</highlighted_element>
+  <language>Markdown</language>
+  <offset>18</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>54</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md</file>
+  <line>113</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/AI-WORKFLOW-STORY.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>41</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>3</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Dibaca'</description>
+  <highlighted_element>Dibaca</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>3</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dari'</description>
+  <highlighted_element>dari</highlighted_element>
+  <language>Markdown</language>
+  <offset>35</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>5</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Fakta'</description>
+  <highlighted_element>Fakta</highlighted_element>
+  <language>Markdown</language>
+  <offset>3</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>5</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'kunci'</description>
+  <highlighted_element>kunci</highlighted_element>
+  <language>Markdown</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kategori'</description>
+  <highlighted_element>Kategori</highlighted_element>
+  <language>Markdown</language>
+  <offset>2</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'VALORANT'</description>
+  <highlighted_element>VALORANT</highlighted_element>
+  <language>Markdown</language>
+  <offset>14</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'masing'</description>
+  <highlighted_element>masing</highlighted_element>
+  <language>Markdown</language>
+  <offset>77</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'masing'</description>
+  <highlighted_element>masing</highlighted_element>
+  <language>Markdown</language>
+  <offset>84</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'juara'</description>
+  <highlighted_element>juara</highlighted_element>
+  <language>Markdown</language>
+  <offset>92</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Juara'</description>
+  <highlighted_element>Juara</highlighted_element>
+  <language>Markdown</language>
+  <offset>132</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'kategori'</description>
+  <highlighted_element>kategori</highlighted_element>
+  <language>Markdown</language>
+  <offset>138</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dapat'</description>
+  <highlighted_element>dapat</highlighted_element>
+  <language>Markdown</language>
+  <offset>147</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'tiket'</description>
+  <highlighted_element>tiket</highlighted_element>
+  <language>Markdown</language>
+  <offset>160</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'penerbangan'</description>
+  <highlighted_element>penerbangan</highlighted_element>
+  <language>Markdown</language>
+  <offset>182</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>7</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dibayar'</description>
+  <highlighted_element>dibayar</highlighted_element>
+  <language>Markdown</language>
+  <offset>202</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>8</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'singkat'</description>
+  <highlighted_element>singkat</highlighted_element>
+  <language>Markdown</language>
+  <offset>64</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>8</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'singkat'</description>
+  <highlighted_element>singkat</highlighted_element>
+  <language>Markdown</language>
+  <offset>88</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>8</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'tentang'</description>
+  <highlighted_element>tentang</highlighted_element>
+  <language>Markdown</language>
+  <offset>96</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>8</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bagaimana'</description>
+  <highlighted_element>bagaimana</highlighted_element>
+  <language>Markdown</language>
+  <offset>104</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>9</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'pemenang'</description>
+  <highlighted_element>pemenang</highlighted_element>
+  <language>Markdown</language>
+  <offset>97</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>10</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'terverifikasi'</description>
+  <highlighted_element>terverifikasi</highlighted_element>
+  <language>Markdown</language>
+  <offset>22</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>10</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dari'</description>
+  <highlighted_element>dari</highlighted_element>
+  <language>Markdown</language>
+  <offset>36</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>11</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syarat'</description>
+  <highlighted_element>Syarat</highlighted_element>
+  <language>Markdown</language>
+  <offset>2</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>12</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'publik'</description>
+  <highlighted_element>publik</highlighted_element>
+  <language>Markdown</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>13</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kriteria'</description>
+  <highlighted_element>Kriteria</highlighted_element>
+  <language>Markdown</language>
+  <offset>2</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>13</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'juri'</description>
+  <highlighted_element>juri</highlighted_element>
+  <language>Markdown</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'resmi'</description>
+  <highlighted_element>resmi</highlighted_element>
+  <language>Markdown</language>
+  <offset>7</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'VALORANT'</description>
+  <highlighted_element>VALORANT</highlighted_element>
+  <language>Markdown</language>
+  <offset>19</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'tersedia'</description>
+  <highlighted_element>tersedia</highlighted_element>
+  <language>Markdown</language>
+  <offset>35</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'opsional'</description>
+  <highlighted_element>opsional</highlighted_element>
+  <language>Markdown</language>
+  <offset>45</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'untuk'</description>
+  <highlighted_element>untuk</highlighted_element>
+  <language>Markdown</language>
+  <offset>54</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'semua'</description>
+  <highlighted_element>semua</highlighted_element>
+  <language>Markdown</language>
+  <offset>60</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>14</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'kategori'</description>
+  <highlighted_element>kategori</highlighted_element>
+  <language>Markdown</language>
+  <offset>66</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kategori'</description>
+  <highlighted_element>Kategori</highlighted_element>
+  <language>Markdown</language>
+  <offset>2</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kalau'</description>
+  <highlighted_element>Kalau</highlighted_element>
+  <language>Markdown</language>
+  <offset>56</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'terinspirasi'</description>
+  <highlighted_element>terinspirasi</highlighted_element>
+  <language>Markdown</language>
+  <offset>62</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'orisinal'</description>
+  <highlighted_element>orisinal</highlighted_element>
+  <language>Markdown</language>
+  <offset>105</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bukan'</description>
+  <highlighted_element>bukan</highlighted_element>
+  <language>Markdown</language>
+  <offset>115</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'konten'</description>
+  <highlighted_element>konten</highlighted_element>
+  <language>Markdown</language>
+  <offset>130</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'patuh'</description>
+  <highlighted_element>patuh</highlighted_element>
+  <language>Markdown</language>
+  <offset>144</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'direkomendasikan'</description>
+  <highlighted_element>direkomendasikan</highlighted_element>
+  <language>Markdown</language>
+  <offset>181</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>15</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'tapi'</description>
+  <highlighted_element>tapi</highlighted_element>
+  <language>Markdown</language>
+  <offset>198</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>17</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dipilih'</description>
+  <highlighted_element>dipilih</highlighted_element>
+  <language>Markdown</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>18</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kategori'</description>
+  <highlighted_element>Kategori</highlighted_element>
+  <language>Markdown</language>
+  <offset>2</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>19</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'jalan'</description>
+  <highlighted_element>jalan</highlighted_element>
+  <language>Markdown</language>
+  <offset>47</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>19</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'tanpa'</description>
+  <highlighted_element>tanpa</highlighted_element>
+  <language>Markdown</language>
+  <offset>65</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>19</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'butuh'</description>
+  <highlighted_element>butuh</highlighted_element>
+  <language>Markdown</language>
+  <offset>71</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>19</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dalam'</description>
+  <highlighted_element>dalam</highlighted_element>
+  <language>Markdown</language>
+  <offset>90</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>19</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'berat'</description>
+  <highlighted_element>berat</highlighted_element>
+  <language>Markdown</language>
+  <offset>119</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'kandidat'</description>
+  <highlighted_element>kandidat</highlighted_element>
+  <language>Markdown</language>
+  <offset>6</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'pilih'</description>
+  <highlighted_element>pilih</highlighted_element>
+  <language>Markdown</language>
+  <offset>16</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'saat'</description>
+  <highlighted_element>saat</highlighted_element>
+  <language>Markdown</language>
+  <offset>22</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bertema'</description>
+  <highlighted_element>bertema</highlighted_element>
+  <language>Markdown</language>
+  <offset>47</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dengan'</description>
+  <highlighted_element>dengan</highlighted_element>
+  <language>Markdown</language>
+  <offset>70</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'aset'</description>
+  <highlighted_element>aset</highlighted_element>
+  <language>Markdown</language>
+  <offset>77</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'orisinal'</description>
+  <highlighted_element>orisinal</highlighted_element>
+  <language>Markdown</language>
+  <offset>82</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'atau'</description>
+  <highlighted_element>atau</highlighted_element>
+  <language>Markdown</language>
+  <offset>135</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dengan'</description>
+  <highlighted_element>dengan</highlighted_element>
+  <language>Markdown</language>
+  <offset>164</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'skor'</description>
+  <highlighted_element>skor</highlighted_element>
+  <language>Markdown</language>
+  <offset>171</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'lokal'</description>
+  <highlighted_element>lokal</highlighted_element>
+  <language>Markdown</language>
+  <offset>190</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Putuskan'</description>
+  <highlighted_element>Putuskan</highlighted_element>
+  <language>Markdown</language>
+  <offset>197</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'berdasarkan'</description>
+  <highlighted_element>berdasarkan</highlighted_element>
+  <language>Markdown</language>
+  <offset>206</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bisa'</description>
+  <highlighted_element>bisa</highlighted_element>
+  <language>Markdown</language>
+  <offset>219</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'harus'</description>
+  <highlighted_element>harus</highlighted_element>
+  <language>Markdown</language>
+  <offset>238</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'dalam'</description>
+  <highlighted_element>dalam</highlighted_element>
+  <language>Markdown</language>
+  <offset>248</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'detik'</description>
+  <highlighted_element>detik</highlighted_element>
+  <language>Markdown</language>
+  <offset>257</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'pertama'</description>
+  <highlighted_element>pertama</highlighted_element>
+  <language>Markdown</language>
+  <offset>263</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'rapi'</description>
+  <highlighted_element>rapi</highlighted_element>
+  <language>Markdown</language>
+  <offset>279</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'videonya'</description>
+  <highlighted_element>videonya</highlighted_element>
+  <language>Markdown</language>
+  <offset>294</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>20</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'jelas'</description>
+  <highlighted_element>jelas</highlighted_element>
+  <language>Markdown</language>
+  <offset>303</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>21</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'tulis'</description>
+  <highlighted_element>tulis</highlighted_element>
+  <language>Markdown</language>
+  <offset>15</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>21</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bagaimana'</description>
+  <highlighted_element>bagaimana</highlighted_element>
+  <language>Markdown</language>
+  <offset>41</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>21</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'membangun'</description>
+  <highlighted_element>membangun</highlighted_element>
+  <language>Markdown</language>
+  <offset>62</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>21</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'potongan'</description>
+  <highlighted_element>potongan</highlighted_element>
+  <language>Markdown</language>
+  <offset>84</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>23</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Langkah'</description>
+  <highlighted_element>Langkah</highlighted_element>
+  <language>Markdown</language>
+  <offset>3</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>23</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'berikutnya'</description>
+  <highlighted_element>berikutnya</highlighted_element>
+  <language>Markdown</language>
+  <offset>11</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>23</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'saat'</description>
+  <highlighted_element>saat</highlighted_element>
+  <language>Markdown</language>
+  <offset>23</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>23</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'bilang'</description>
+  <highlighted_element>bilang</highlighted_element>
+  <language>Markdown</language>
+  <offset>31</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>23</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'jalan'</description>
+  <highlighted_element>jalan</highlighted_element>
+  <language>Markdown</language>
+  <offset>38</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>24</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Registrasi'</description>
+  <highlighted_element>Registrasi</highlighted_element>
+  <language>Markdown</language>
+  <offset>3</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>24</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>17</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>24</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'akun'</description>
+  <highlighted_element>akun</highlighted_element>
+  <language>Markdown</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>24</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'klaim'</description>
+  <highlighted_element>klaim</highlighted_element>
+  <language>Markdown</language>
+  <offset>40</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>25</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Tentukan'</description>
+  <highlighted_element>Tentukan</highlighted_element>
+  <language>Markdown</language>
+  <offset>3</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>25</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'konsep'</description>
+  <highlighted_element>konsep</highlighted_element>
+  <language>Markdown</language>
+  <offset>12</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>25</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'kecil'</description>
+  <highlighted_element>kecil</highlighted_element>
+  <language>Markdown</language>
+  <offset>38</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>25</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'selesai'</description>
+  <highlighted_element>selesai</highlighted_element>
+  <language>Markdown</language>
+  <offset>45</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>26</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'publik'</description>
+  <highlighted_element>publik</highlighted_element>
+  <language>Markdown</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'narasi'</description>
+  <highlighted_element>narasi</highlighted_element>
+  <language>Markdown</language>
+  <offset>22</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>27</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Inggris'</description>
+  <highlighted_element>Inggris</highlighted_element>
+  <language>Markdown</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>28</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Tulis'</description>
+  <highlighted_element>Tulis</highlighted_element>
+  <language>Markdown</language>
+  <offset>3</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/RESEARCH.md</file>
+  <line>28</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/RESEARCH.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'sebelum'</description>
+  <highlighted_element>sebelum</highlighted_element>
+  <language>Markdown</language>
+  <offset>49</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/METHODOLOGY.md</file>
+  <line>130</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/METHODOLOGY.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>12</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/LICENSE</file>
+  <line>3</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/LICENSE" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Supriatna'</description>
+  <highlighted_element>Supriatna</highlighted_element>
+  <language>TEXT</language>
+  <offset>25</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>93</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Btns'</description>
+  <highlighted_element>Btns</highlighted_element>
+  <language>CSS</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>94</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Btns'</description>
+  <highlighted_element>Btns</highlighted_element>
+  <language>CSS</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>126</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'multVal'</description>
+  <highlighted_element>multVal</highlighted_element>
+  <language>XML</language>
+  <offset>81</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>152</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'gameover'</description>
+  <highlighted_element>gameover</highlighted_element>
+  <language>XML</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>175</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'cornerBtns'</description>
+  <highlighted_element>cornerBtns</highlighted_element>
+  <language>XML</language>
+  <offset>11</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>214</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'skyslimit'</description>
+  <highlighted_element>skyslimit</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>214</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'boothblaster'</description>
+  <highlighted_element>boothblaster</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>215</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'skyslimit'</description>
+  <highlighted_element>skyslimit</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>18</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>215</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'boothblaster'</description>
+  <highlighted_element>boothblaster</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>247</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'mult'</description>
+  <highlighted_element>mult</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>259</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'mult'</description>
+  <highlighted_element>mult</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>332</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Mult'</description>
+  <highlighted_element>Mult</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>391</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'mult'</description>
+  <highlighted_element>mult</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>5</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>412</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'gameover'</description>
+  <highlighted_element>gameover</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>426</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'gameover'</description>
+  <highlighted_element>gameover</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>451</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'gameover'</description>
+  <highlighted_element>gameover</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>615</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Segoe'</description>
+  <highlighted_element>Segoe</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24</offset>
+  <length>5</length>
+</problem>
+</problems>
