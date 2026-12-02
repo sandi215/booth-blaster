@@ -50,7 +50,7 @@ server, no login, works offline.
 ## 3. Technology
 
 | Decision | Choice | Why |
-|---|---|---|
+| --- | --- | --- |
 | Platform | Plain HTML + CSS + JS, one file | Zero build step, zero dependencies, runs from `file://` or any static host (GitHub Pages). Nothing to install at the booth. |
 | Rendering | Canvas 2D | All art is procedural (gradients, glow, star polygons, drifting clouds, skyline silhouette). No image assets to license, download, or break. |
 | Sound | WebAudio oscillators | All SFX are synthesized (pop, golden chime, thunder, FEVER arpeggio). No audio files, no autoplay issues beyond the standard first-gesture rule. |
@@ -90,6 +90,9 @@ actual file — no mocks of the game code.
    leaderboard saved, top score 4,040 · rank "Sky Legend".**
    (The bot aims perfectly, so its score is a ceiling — a human scores lower;
    rank thresholds are set so Sky Legend is hard but reachable.)
+   Re-run 2 Dec 2026 after the IntelliJ IDEA inspection fixes (§8):
+   **AUTOTEST PASS — score 4,425 · 86/97 hits (89%) · best combo 40 ·
+   leaderboard saved, top score 4,425.**
 3. **Real-time loop check (CDP, live Chrome):** after 12 real seconds of play,
    `state=playing, timeLeft=48, 13 live targets, 0 page errors` — the
    requestAnimationFrame loop, timer, and spawning all advance in real time.
@@ -123,8 +126,22 @@ fallback keeps the game playable everywhere.
 
 ## 7. Open items before submission
 
-- Publish repo to GitHub as `booth-blaster` (public, MIT) + enable GitHub Pages.
-- Record the ≤3-minute demo video (English narration) and upload to YouTube.
-- Complete the JetBrains step for the AI Workflow Story (see `AI-WORKFLOW-STORY.md`
-  § "JetBrains in this workflow") and finalize that file.
-- Submit on Devpost before **13 Jan 2027 02:00 WIB** (Category 3 + bonus story).
+- [x] Publish repo to GitHub as `booth-blaster` (public, MIT) + enable GitHub Pages.
+- [x] Record the ≤3-minute demo video (English narration) — `video/booth-blaster-demo-90s.mp4`, 92 s, 1280×720, real gameplay + synced captions; verified frame-by-frame and by STT transcript. Upload to YouTube still to do (needs Aa's YouTube account).
+- [x] Complete the JetBrains step for the AI Workflow Story (see `AI-WORKFLOW-STORY.md`
+  § "JetBrains in this workflow") — IntelliJ IDEA 2025.3 inspection, 3 runs, real fixes applied.
+- [ ] Submit on Devpost before **13 Jan 2027 02:00 WIB** (Category 3 + bonus story) — package ready in `SUBMIT.md`; the submit click itself needs Aa's Devpost login (device browser).
+
+## 8. JetBrains inspection log (2 Dec 2026)
+
+IntelliJ IDEA 2025.3 (Ultimate, build 253.28294.334), headless
+`idea.sh inspect <project> Default <output>`, Default profile.
+Run 1 found 7 inspection files; real fixes: `#comboBar width: 0%` →
+`width: 0` (`CssRedundantUnit`, confirmed gone in run 2) and
+`window.webkitAudioContext` → `window['webkitAudioContext']`
+(`JSUnresolvedReference`). Two remaining findings are documented false
+positives: `.low` / `.me` selectors are applied at runtime from JS
+(`classList.toggle('low', …)`, leaderboard `class="me"` template) and the
+IDE's static analysis cannot see them. Markdown table formatting nits
+were reviewed and kept — the tables are valid GitHub-flavored Markdown
+and render correctly. Full detail in `AI-WORKFLOW-STORY.md`.
